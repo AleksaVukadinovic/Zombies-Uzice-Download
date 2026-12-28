@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zombies Užice</title>
+<meta name="description" content="Co-op zombie survival in Užice. Download the game and read what is new.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#14110f;--ink:#f1e9dc;--dim:#c0b3a2;--sun:#f5b045;--line:#3a312a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+a{color:var(--sun)}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.in{max-width:1180px;margin:auto;padding-inline:clamp(20px,5vw,56px)}
+header{min-height:min(88vh,820px);display:flex;align-items:center;background:linear-gradient(90deg,#14110fe8 0,#14110f99 42%,#14110f00 72%),linear-gradient(0deg,var(--bg) 0,#14110f00 22%),url(menu.jpg) 68% 40%/cover}
+header .in{width:100%;padding-block:48px}
+h1{font-size:clamp(64px,11vw,128px);line-height:.92;text-transform:uppercase}
+#now{margin:14px 0 0;font-size:15px}header p{max-width:27em;margin:18px 0 28px;font-size:19px}
+.get{display:inline-block;background:var(--sun);color:#1c1206;font:700 26px/1.1 "Barlow Condensed",Impact,sans-serif;padding:15px 26px;min-width:210px;text-decoration:none;border-radius:3px}
+a.get:hover{background:#ffc566}
+.get.soon{background:#3a312a;color:var(--ink)}
+.gets{display:flex;flex-wrap:wrap;gap:14px}.get small{display:block;margin-top:5px;font:600 15px/1.3 Barlow,system-ui,sans-serif}
+h2{font-size:clamp(36px,5vw,50px)}h3{font-size:25px}
+section{padding-block:clamp(48px,7vw,84px)}
+.os{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 64px;margin-top:30px}
+.os ol{margin:12px 0 0;padding-left:1.25em;color:var(--dim)}.os li{margin:10px 0;padding-left:4px}.os li::marker{color:var(--sun);font-weight:600}
+.play p,.why{margin:8px 0 0;color:var(--dim)}.why{margin-top:26px;max-width:44em}
+.os b,.play b{color:var(--ink);font-weight:600}
+.play{background:linear-gradient(90deg,#14110ff2 0,#14110fcc 48%,#14110f33 100%),url(horde.jpg) 60% 45%/cover}
+.play .in>div{max-width:34em}.play h2{margin-bottom:18px}
+article{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px 48px;border-top:1px solid var(--line);padding-top:28px;margin-top:32px}
+.ver h3{font-size:58px;color:var(--sun)}.ver p{margin:4px 0 0;color:var(--dim)}
+.groups{columns:2 300px;column-gap:44px}.groups div{break-inside:avoid;margin-bottom:26px}
+ul{margin:8px 0 0;padding-left:1.1em}li{margin:6px 0}li::marker{color:var(--sun)}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px}footer .in{padding-block:26px}
+@media(max-width:700px){header{align-items:flex-end;background:linear-gradient(0deg,var(--bg) 18%,#14110fb8 55%,#14110f22 100%),url(menu.jpg) 73% 0/cover}article{grid-template-columns:minmax(0,1fr)}.play{background:linear-gradient(#14110fd9,#14110fd9),url(horde.jpg) 60%/cover}}
+</style></head><body>
+<header><div class="in">
+<h1>Zombies<br>Užice</h1>
+<p>Six days to loot, craft and build. On the seventh night the horde comes. Survive it with up to five friends.</p>
+<div class="gets">
+<span class="get soon" id="win">Windows<small>Coming soon</small></span>
+<span class="get soon" id="mac">Mac<small>Coming soon</small></span>
+</div>
+<p id="now"></p>
+</div></header>
+<main>
+<section><div class="in">
+<h2>How to install</h2>
+<div class="os">
+<div><h3>On Windows</h3><ol>
+<li>Click <b>Windows</b> above and open <b>ZombiesUziceSetup.exe</b> from your downloads.</li>
+<li>If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>Click through the installer, then start <b>Zombies Uzice</b> from your desktop.</li>
+</ol></div>
+<div><h3>On a Mac</h3><ol>
+<li>Click <b>Mac</b> above and open <b>ZombiesUzice.dmg</b> from your downloads.</li>
+<li>Drag <b>Zombies Uzice</b> onto the Applications folder, then open it from there.</li>
+<li>If the Mac refuses, click <b>Done</b>. Open System Settings, Privacy &amp; Security, scroll down and click <b>Open Anyway</b>.</li>
+</ol></div>
+</div>
+<p class="why">The warnings appear because we have not paid Microsoft and Apple to register the game. You only see them the first time.</p>
+</div></section>
+<section class="play"><div class="in"><div>
+<h2>Play together</h2>
+<p><b>Everyone needs the same version.</b> When a new one is out, download it here and install it over the old one. Your worlds and settings stay.</p>
+<p><b>Start Steam first.</b> One of you opens a world, presses Esc and picks Invite friends. Steam will call the game Spacewar, and that is fine.</p>
+<p><b>The world lives on the host's PC,</b> so the same person has to open it next time.</p>
+</div></div></section>
+<section><div class="in">
+<h2>Patch notes</h2>
+<div id="notes"><p>The notes are on <a href="https://github.com/AleksaVukadinovic/Zombies-Uzice-Download/releases">the list of versions</a>.</p></div>
+</div></section>
+</main>
+<footer><div class="in">A private, non-commercial game made by friends. City built from map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</div></footer>
+<script>
+{
+// The versions, their notes and their files come from GitHub, so a release shows up here without changing this page.
+const api='https://api.github.com/repos/AleksaVukadinovic/Zombies-Uzice-Download/releases?per_page=30';
+const files={win:['ZombiesUziceSetup.exe','Windows','64-bit Windows 10 or 11'],mac:['ZombiesUzice.dmg','Mac','Apple chip, M1 or newer']};
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
+const day=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const file=(r,id)=>r.assets.find(a=>a.name===files[id][0]&&a.state==='uploaded');
+
+function notes(r){
+  const box=el('article'),ver=el('div','ver'),groups=el('div','groups');
+  ver.append(el('h3','',r.tag_name.replace(/^v/,'')),el('p','',day(r.published_at)));
+  let group,list;
+  const open=t=>{group=el('div');if(t)group.append(el('h3','',t));groups.append(group);list=null};
+  for(const line of (r.body||'').split(/\r?\n/)){
+    if(!line.trim()||/^Build [0-9a-f]{40}$/.test(line))continue;
+    const head=line.match(/^#+ (.*)/),item=line.match(/^[-*] (.*)/);
+    if(head){open(head[1]);continue}
+    if(!group)open();
+    if(item){if(!list)group.append(list=el('ul'));list.append(el('li','',item[1]))}
+    else{group.append(el('p','',line));list=null}
+  }
+  box.append(ver,groups);return box;
+}
+
+fetch(api).then(r=>r.ok?r.json():Promise.reject(r.status)).then(all=>{
+  all=all.filter(r=>!r.draft&&!r.prerelease&&(file(r,'win')||file(r,'mac'))).sort((a,b)=>b.published_at.localeCompare(a.published_at));
+  if(!all.length)return;
+  // Players need the same version, so one that both systems have goes before a newer one that is only half there.
+  const now=all.find(r=>file(r,'win')&&file(r,'mac'))||all[0];
+  for(const id in files){
+    const f=file(now,id);if(!f)continue;
+    const a=el('a','get',files[id][1]);a.id=id;a.href=f.browser_download_url;
+    a.append(el('small','',`${(f.size/1e9).toFixed(1)} GB, ${files[id][2]}`));
+    document.getElementById(id).replaceWith(a);
+  }
+  document.getElementById('now').textContent=`Version ${now.tag_name.replace(/^v/,'')}, ${day(now.published_at)}`;
+  document.getElementById('notes').replaceChildren(...all.slice(all.indexOf(now)).map(notes));
+}).catch(()=>{
+  // GitHub does not answer: the buttons lead to its own list of files instead.
+  for(const id in files){const a=el('a','get',files[id][1]);a.href='https://github.com/AleksaVukadinovic/Zombies-Uzice-Download/releases/latest';a.append(el('small','','Pick '+files[id][0]));document.getElementById(id).replaceWith(a)}
+});
+}
+</script></body></html>
